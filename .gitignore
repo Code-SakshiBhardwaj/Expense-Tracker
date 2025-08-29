@@ -1,0 +1,12 @@
+# Ignore all node_modules
+**/node_modules/
+
+# Ignore all package-lock.json files
+**/package-lock.json
+
+# Optional: ignore logs and build folders
+**/yarn.lock
+**/pnpm-lock.yaml
+**/dist/
+**/build/
+**/.DS_Store

@@ -1,0 +1,69 @@
+.budget-container {
+  margin: 1rem;
+}
+
+.budget-chart-container {
+  width: 28.5rem;
+  background-color: transparent;
+  padding: 2rem;
+  border-radius: 0.65rem;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 12px;
+}
+
+.budget-heading {
+  display: inline-block;
+  margin-bottom: 2rem;
+  font-size: 1.4rem;
+}
+
+.budget-details {
+  margin: 2rem;
+  display: flex;
+}
+
+.budget-details-items {
+  margin: 1rem 2.25rem;
+  padding: 0.2rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.color-notation {
+  width: 20px;
+  height: 10px;
+  border-radius: 10px;
+  background-color: red;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.blue {
+  background-color: #3d7ff1;
+}
+
+.grey {
+  background-color: #d8dbdcff;
+}
+
+.red {
+  background-color: #d42828ff;
+}
+
+.budget-category {
+  font-size: 0.7rem;
+}
+
+.center-budget {
+  margin: 7.2rem 8.5rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.bold-budget {
+  font-weight: bold;
+  font-size: 25px;
+}

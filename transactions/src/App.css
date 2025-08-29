@@ -1,0 +1,60 @@
+* {
+  --dark-shadow-color: rgb(23, 57, 66);
+  --light-shadow-color: rgb(119, 139, 148);
+}
+.transaction-light {
+  background-color: white;
+  color: #000;
+}
+.transaction-dark {
+  background-color: var(--dark-shadow-color);
+  color: white;
+}
+.transaction-recent-heading {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 2px;
+}
+
+.transaction-view-btn {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.25rem;
+  border: none;
+  border-radius: 10px;
+  margin: 2px 2px 8px 3rem;
+}
+
+.transaction-view-btn-dark {
+  color: rgb(9, 9, 70);
+  background-color: white;
+}
+
+.transaction-view-btn-light {
+  color: white;
+  background-color: rgb(9, 9, 70);
+}
+
+.listed-container {
+  overflow-y: auto;
+  max-height: 90vh;
+  padding: 0.2rem;
+}
+
+#negetive {
+  color: red;
+}
+
+#positive {
+  color: green;
+}
+
+.alignRight {
+  float: right;
+  margin-right: 0.5rem;
+}
+
+.large_trans_item {
+  font-size: 0.85rem;
+  padding: 0.35rem;
+}
